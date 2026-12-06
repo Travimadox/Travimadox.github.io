@@ -21,6 +21,7 @@ const schema = { '@context': 'https://schema.org', '@type': 'Person', name: site
     <title>{site.name} | {title}</title><meta name="description" content={description}/>
     {canonical && <link rel="canonical" href={canonical}/>}
     <meta name="theme-color" content="#ffd23f"/>
+    <meta name="google-site-verification" content="mUYqVDEORnzwsJ1E69g-Q8iUYQVkyCNKcWsE7V5XXFY"/>
     <meta property="og:type" content="website"/><meta property="og:title" content={`${site.name} | ${title}`}/><meta property="og:description" content={description}/>
     {canonical && <meta property="og:url" content={canonical}/>}
     <meta property="og:image" content={Astro.site ? new URL('/social-card.png', Astro.site).href : '/social-card.png'}/>
