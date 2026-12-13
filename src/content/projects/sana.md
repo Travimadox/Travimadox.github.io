@@ -47,7 +47,7 @@ The mapping results are published at SATNAC 2026. The steerable map on the homep
 
 ## Research context
 
-MSc (Eng), Electrical Engineering: Robotics & Computer Vision, University of Cape Town, supervised by Dr. Paul Amayo. Supported by the Mastercard Foundation scholarship.
+MSc (Eng), Electrical Engineering: Robotics & Computer Vision, University of Cape Town, supervised by Dr. Paul Amayo. Funded by the National Research Foundation (NRF).
 
 **T. Webb, P. Amayo, T. Nemaangani.** From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots. *SATNAC 2026*, full paper. [Project page](https://travimadox.github.io/sana-map-page/) · [PDF](https://travimadox.github.io/sana-map-page/static/pdf/paper.pdf) · [Code](https://github.com/Travimadox/SANA-map)
 

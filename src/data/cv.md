@@ -4,7 +4,7 @@ Robotics researcher and educator building semantic perception and navigation sys
 
 My MSc project, SANA (Semantic Agricultural Navigation Agent), lets a Clearpath Husky A300 follow crop rows without a prior teach run. It combines real-time open-vocabulary semantic mapping with a behavioural-cloning navigation policy, running live on the robot.
 
-Alongside research, I lecture and run labs for UCT's Embedded Systems II course (EEE3096S) and co-supervise undergraduate design and thesis projects. I am Kenyan-born, a Mastercard Foundation Scholar, and I care about robotics that works in African farms and fields.
+Alongside research, I lecture and run labs for UCT's Embedded Systems II course (EEE3096S) and co-supervise a third-year design project. I am Kenyan-born, completed my BSc as a Mastercard Foundation Scholar, and I care about robotics that works in African farms and fields.
 
 Next: a PhD on lifelong, self-improving semantic autonomy — robots that keep adapting their maps and navigation policies across seasons and fields.
 
@@ -22,6 +22,7 @@ Next: a PhD on lifelong, self-improving semantic autonomy — robots that keep a
 - Thesis: *SANA — Semantic Agricultural Navigation Agent*, African Robotics Unit (ARU)
 - Supervisor: Dr. Paul Amayo
 - Expected completion: February 2027
+- Funded by the National Research Foundation (NRF), 2026–2027
 
 **BSc (Eng) Electrical & Computer Engineering — First Class Honours** · University of Cape Town · Mar 2021 – Nov 2024
 
@@ -75,7 +76,7 @@ Field results for the mapping system (SANA-map, SATNAC 2026): YOLOE at 30.3 fps 
 
 ## Teaching & lecturing
 
-**Assistant Lecturer & Teaching Assistant — EEE3096S Embedded Systems II** · UCT Dept. of Electrical Engineering · Jul 2026 – present · Convenor: Assoc. Prof. S. Winberg
+**Assistant Lecturer & Teaching Assistant — EEE3096S Embedded Systems II** · UCT Dept. of Electrical Engineering · Jul – Dec 2026 · Convenor: Assoc. Prof. S. Winberg
 
 - Lecture two NQF Level 7 modules: Embedded Communications, and Sampling, ADCs & DACs (4 lectures each)
 - Redesigned the course's practical programme: 25 practicals, 7 integrative projects, and a shared integrity toolkit (per-student randomised parameters, AI-use logs, predict-before-measure lab cycles)
@@ -132,10 +133,10 @@ Field results for the mapping system (SANA-map, SATNAC 2026): YOLOE at 30.3 fps 
 | Year | Award |
 | --- | --- |
 | 2026 | 5th place, IndabaX South Africa Cocoa Contamination Hackathon (Zindi) |
-| 2025– | National Research Foundation (NRF) postgraduate research support |
+| 2026–2027 | National Research Foundation (NRF) MSc funding |
 | 2024 | BSc (Eng) awarded with First Class Honours |
 | 2021–2023 | Dean's Merit List, Faculty of Engineering & the Built Environment, UCT (three consecutive years) |
-| 2021– | Mastercard Foundation Scholar, UCT (undergraduate and postgraduate) |
+| 2021–2024 | Mastercard Foundation Scholar, UCT (undergraduate) |
 
 ## Leadership & service
 
